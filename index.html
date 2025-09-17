@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nadia Akter | Data Analysis</title>
+  <meta name="description" content="Student portfolio and subject hub for Data Analysis" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a; /* slate-900 */
+      --card:#111827cc; /* gray-900/80 */
+      --muted:#94a3b8; /* slate-400 */
+      --text:#e5e7eb; /* gray-200 */
+      --accent:#22d3ee; /* cyan-400 */
+      --ring:#38bdf8; /* sky-400 */
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif;
+      color:var(--text);
+      background: radial-gradient(1200px 600px at 80% -10%,#1f2937,transparent),
+                  radial-gradient(800px 500px at -10% 10%,#0ea5e9,transparent),
+                  var(--bg);
+      min-height:100vh;
+    }
+    /* Navigation */
+    .nav{
+      position:sticky;top:0;z-index:50;
+      backdrop-filter: blur(10px);
+      background: #0b1220cc;
+      border-bottom:1px solid #1f2937;
+    }
+    .nav-inner{
+      display:flex;align-items:center;justify-content:space-between;
+      max-width:1100px;margin:0 auto;padding:12px 18px;
+    }
+    .brand{font-weight:800;letter-spacing:.5px}
+    .brand span{color:var(--accent)}
+    .links a{color:var(--text);text-decoration:none;margin:0 10px;font-weight:600;opacity:.85}
+    .links a:hover{opacity:1;border-bottom:2px solid var(--accent)}
+    /* Hero */
+    .hero{max-width:1100px;margin:0 auto;padding:64px 18px 40px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+    .badge{display:inline-flex;gap:8px;align-items:center;font-size:12px;color:var(--muted);background:#0b1326;border:1px solid #1f2941;padding:6px 10px;border-radius:999px}
+    .title{font-size:42px;line-height:1.1;margin:14px 0 10px}
+    .lead{color:#cbd5e1;font-size:16px;max-width:60ch}
+    .pillrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .pill{border:1px solid #1f2941;background:#0b1326;padding:10px 14px;border-radius:999px;color:#c7d2fe}
+    .card{
+      background:linear-gradient(180deg,#0b1220,#0b1220), var(--card);
+      border:1px solid #1f2937;border-radius:16px;padding:18px;
+      box-shadow:0 10px 30px #00000040;
+    }
+    .avatar{
+      width:100%;aspect-ratio:1/1;border-radius:14px;object-fit:cover;border:2px solid #1f2937;
+      background:linear-gradient(135deg,#60a5fa22,#22d3ee22);
+    }
+    /* Sections */
+    section{max-width:1100px;margin:0 auto;padding:28px 18px}
+    h2{font-size:28px;margin:6px 0 18px}
+    .grid{display:grid;gap:18px}
+    @media(min-width:900px){.grid.cols-3{grid-template-columns:repeat(3,1fr)}.grid.cols-2{grid-template-columns:repeat(2,1fr)}}
+    .kpi{display:flex;flex-direction:column;gap:2px}
+    .kpi .label{font-size:12px;color:var(--muted)}
+    .kpi .val{font-weight:800;font-size:20px}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#01313a;font-weight:800;border:none;border-radius:10px;padding:12px 14px;text-decoration:none}
+    .btn:hover{filter:brightness(1.05)}
+    /* Assignment cards */
+    .assign{display:flex;flex-direction:column;gap:10px}
+    .tag{display:inline-block;font-size:12px;color:#06b6d4;background:#052f36;padding:4px 8px;border:1px solid #0e7490;border-radius:999px}
+    .muted{color:var(--muted)}
+    details{background:#0b1326;border:1px solid #1f2941;border-radius:12px;padding:12px}
+    summary{cursor:pointer;font-weight:600}
+    /* Footer */
+    footer{border-top:1px solid #1f2937;color:#94a3b8;padding:26px 18px;text-align:center;margin-top:30px}
+    /* Small utilities */
+    .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .space{height:8px}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Nadia <span>Akter</span></div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#subject">Subject</a>
+        <a href="#assignments">Assignments</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <span class="badge">🎓 Bachelor Student · Student ID: <b>2517845</b></span>
+      <h1 class="title">Data Analysis — Coursework & Portfolio</h1>
+      <p class="lead">Hi! I’m <b>Nadia Akter</b>. This simple website collects my <b>Data Analysis</b> subject information, weekly assignments, and personal details in one place. It’s built as a single HTML file so I can publish it easily on GitHub Pages.</p>
+      <div class="pillrow">
+        <span class="pill">Python / Excel</span>
+        <span class="pill">Data Cleaning</span>
+        <span class="pill">Visualization</span>
+        <span class="pill">Reports</span>
+      </div>
+      <div class="space"></div>
+      <div class="row">
+        <a class="btn" href="#assignments">📂 View Assignments</a>
+        <a class="btn" href="#contact">✉️ Contact</a>
+      </div>
+    </div>
+    <div class="card">
+      <img class="avatar" alt="Profile placeholder" src="data:image/svg+xml;utf8,<?xml version='1.0' encoding='UTF-8'?><svg xmlns='http://www.w3.org/2000/svg' width='800' height='800'><defs><linearGradient id='g' x1='0' x2='1' y1='0' y2='1'><stop offset='0%' stop-color='%2360a5fa'/><stop offset='100%' stop-color='%2322d3ee'/></linearGradient></defs><rect width='100%' height='100%' fill='%230b1220'/><circle cx='400' cy='300' r='160' fill='url(%23g)' opacity='0.3'/><circle cx='400' cy='460' r='200' fill='url(%23g)' opacity='0.15'/><text x='50%' y='52%' fill='%23e5e7eb' font-size='48' font-family='Inter, Arial' text-anchor='middle'>NA</text></svg>"/>
+      <div class="space"></div>
+      <div class="grid cols-3">
+        <div class="kpi"><span class="label">Subject</span><span class="val">Data Analysis</span></div>
+        <div class="kpi"><span class="label">Term</span><span class="val">2025</span></div>
+        <div class="kpi"><span class="label">Location</span><span class="val">South Korea</span></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="grid cols-2">
+      <div class="card">
+        <p>My name is <b>Nadia Akter</b>, originally from Bangladesh and currently studying in South Korea. I’m passionate about business, data, and using analytics to make smart decisions. This page will grow each week with my coursework and reflections.</p>
+        <p class="muted">Tip: replace this text with your own short bio. You can also link a PDF resume by adding a file named <code>Resume.pdf</code> to your repo and linking it below.</p>
+        <div class="row">
+          <a class="btn" href="Resume.pdf" target="_blank" rel="noopener">📄 View Resume (optional)</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:6px">Subject Quick Info</h3>
+        <ul>
+          <li><b>Instructor:</b> (Add your professor’s name)</li>
+          <li><b>Course Code:</b> (Add code if any)</li>
+          <li><b>Campus:</b> (Add details)</li>
+          <li><b>Tools:</b> Excel, Python, Google Sheets, Tableau/Power BI</li>
+        </ul>
+        <details>
+          <summary>Learning Outcomes</summary>
+          <ul class="muted">
+            <li>Clean and prepare datasets</li>
+            <li>Create charts that explain insights</li>
+            <li>Summarize findings in short reports</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subject">
+    <h2>Subject Hub</h2>
+    <div class="grid cols-3">
+      <div class="card">
+        <h3>Announcements</h3>
+        <ul>
+          <li>[DD/MM] Assignment 1 due (update this)</li>
+          <li>[DD/MM] Quiz date (update this)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#" target="_blank" rel="noopener">Syllabus (PDF)</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Lecture Slides</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Datasets Folder</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Progress</h3>
+        <p class="muted">Track your work completion here.</p>
+        <ul>
+          <li>Assignment 1 – <b>In progress</b></li>
+          <li>Assignment 2 – <b>Not started</b></li>
+          <li>Final Project – <b>Not started</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="assignments">
+    <h2>Assignments</h2>
+    <div class="grid cols-2">
+      <div class="card assign">
+        <div class="row"><span class="tag">A1</span><h3 style="margin:0">Descriptive Statistics Report</h3></div>
+        <p class="muted">Summarize a dataset with tables and visualizations. Include mean, median, mode, variance, and charts.</p>
+        <details>
+          <summary>Submission & Files</summary>
+          <ul>
+            <li><a href="#" target="_blank">Report.pdf</a> (add link)</li>
+            <li><a href="#" target="_blank">dataset.csv</a> (add link)</li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="card assign">
+        <div class="row"><span class="tag">A2</span><h3 style="margin:0">Data Cleaning Notebook</h3></div>
+        <p class="muted">Fix missing data, remove duplicates, standardize columns, and document steps.</p>
+        <details>
+          <summary>Submission & Files</summary>
+          <ul>
+            <li><a href="#" target="_blank">cleaning.ipynb</a> (add link)</li>
+            <li><a href="#" target="_blank">raw.csv</a> → <a href="#" target="_blank">clean.csv</a></li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="card assign">
+        <div class="row"><span class="tag">A3</span><h3 style="margin:0">Visualization Dashboard</h3></div>
+        <p class="muted">Create clear charts to answer business questions. Explain each insight in 1–2 lines.</p>
+        <details>
+          <summary>Submission & Files</summary>
+          <ul>
+            <li><a href="#" target="_blank">dashboard.pbix</a> (or <code>.twbx</code>)</li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="card assign">
+        <div class="row"><span class="tag">Final</span><h3 style="margin:0">Capstone Analysis</h3></div>
+        <p class="muted">End-to-end analysis with data prep, modeling/EDA, and a short presentation.</p>
+        <details>
+          <summary>Submission & Files</summary>
+          <ul>
+            <li><a href="#" target="_blank">slides.pdf</a></li>
+            <li><a href="#" target="_blank">code.zip</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>For course feedback or collaboration, reach me at <a href="mailto:elanadia69@gmail.com">elanadia69@gmail.com</a>.</p>
+      <form onsubmit="event.preventDefault();alert('Thanks! This demo form does not send messages.');">
+        <label class="sr-only" for="msg">Message</label>
+        <textarea id="msg" rows="4" placeholder="Write a short message…" style="width:100%;padding:12px;border-radius:12px;border:1px solid #1f2941;background:#0b1326;color:var(--text)"></textarea>
+        <div class="space"></div>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="y"></span> Nadia Akter · Data Analysis · Student ID 2517845
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
